@@ -6,4 +6,8 @@ export const auth = betterAuth({
   database: prismaAdapter(db, {
     provider: "postgresql", // or "mysql", "sqlite", ...etc
   }),
+
+  emailAndPasswrod: {
+    enabled: "rue",
+  },
 });
