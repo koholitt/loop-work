@@ -1,7 +1,12 @@
+"use server";
 import { db } from "../prisma/db";
 
-const User = await db.orm.public.User.create({
-  email: "emailTest@example.com",
-  name: "test user",
-  lastName: "user",
-});
+export async function getData(formData: FormData) {
+  const newUser = await db.orm.public.User.create({
+    name: String(formData.get("name")).trim(),
+    lastName: "test",
+    email: "emailTest@example.com",
+  });
+
+  return newUser;
+}
