@@ -4,3 +4,6 @@
 //conect with better auth
 //implement account creation
 //implement sign-up/in
+export default function main() {
+  return <div>hello</div>;
+}

@@ -7,6 +7,4 @@ export async function getData(formData: FormData) {
     lastName: "test",
     email: "emailTest@example.com",
   });
-
-  return newUser;
 }
