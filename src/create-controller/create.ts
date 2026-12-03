@@ -2,9 +2,8 @@
 import { db } from "../prisma/db";
 
 export async function getData(formData: FormData) {
-  const newUser = await db.orm.public.User.create({
+  const newUser = await db.orm.public.Role.create({
     name: String(formData.get("name")).trim(),
-    lastName: "test",
-    email: "emailTest@example.com",
+    description: String(formData.get("description")).trim(),
   });
 }
